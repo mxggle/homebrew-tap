@@ -1,6 +1,6 @@
 cask "phraselens" do
-  version "0.17.1"
-  sha256 "9fe7af295a2ffd51fdce5fc2b2f791647b9974f2550e98acadb6c99ff3b2b4cf"
+  version "0.18.0"
+  sha256 "7ccb139f0d852e511ade5c74de8acc3e956b6f2b9206f91b8a3a740a366d4313"
 
   url "https://github.com/mxggle/phrase-lens/releases/download/v#{version}/PhraseLens.dmg"
   name "PhraseLens"
